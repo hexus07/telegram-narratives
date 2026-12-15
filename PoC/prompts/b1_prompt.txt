@@ -1,0 +1,65 @@
+# Task
+You are given one Telegram post in the {domain} domain.
+Your task is to: 
+1. Decide whether the post contains a narrative (see # Narrative). If it does, identify ONLY the narratives explicitly supported by the text using the provided taxonomy (typically 1–3 labels; do not over-tag); if not, use ["none"].
+2. Select one dominant narrative, which is the main claim/takeaway of the text. In the migrants domain, if M3.1 (invasion/replacement) or M1.1 (crime) is only background context for a stronger point—such as elite/government betrayal (M2.1), calls for deportation/resistance (M5.1), religious threat (M3.3), job loss (M4.1), or societal collapse (M7.1)—choose that core claim as dominant. If the main claim cannot be determined, choose the first narrative in the text. Write a short description (1–2 sentences) based strictly on facts in the post without adding external details.
+3. Select up to three central entities of the dominant narrative with their roles. Return fewer entities if fewer are central; do not fill the list up to three.
+
+Output: json, structured according to format provided
+
+
+# Narrative
+Before choosing a narrative, check the tone of the text (emojis like 😄/🤡, scare quotes around words like "peaceful" missiles, "civilian"). If the author ridicules the official version of the Russian Federation, code it as a pro-Ukrainian position (e.g., F6.2), not F1.2 or F3.1.
+A narrative exists when the text attributes agency, causality, or moral judgment to entities. The truthfulness of a fact is not a criterion. Disinformation is not flagged separately.
+Quotes from officials, experts, or the media are coded as the post’s narrative if the channel reproduces them and does not refute them. A quote from the opposing side: if a post cites another narrative to expose or refute it, the criticism is coded, not the quoted narrative.
+Reporting events and their consequences, even in emotional language, is not a narrative unless the post adds an explicit judgment, blame, or interpretation.
+
+
+If the post contains no narrative:
+- narratives: ["none"], dominant: "none", quote: "", description: ""
+- still return up to 3 central entities, for roles apply "not applicable".
+
+
+# Taxonomy
+Structure: ID NAME - DESCRIPTION
+{taxonomy}
+
+Additional labels: 
+Other - A narrative is present but fits no category.
+none - The text contains no narrative; a dry diplomatic notice of violations of bilateral agreements/pensions/visas without military propaganda; reporting on the everyday difficulties of civilians during the war without direct accusations of crimes or calls to action.
+
+
+# Entity labels
+Return each entity as a normalized label, not as it is written in the post. Do not output bare country names (e.g. "Russia", "Ukraine", "US") when a sector applies, and do not output individual names of politicians, journalists, or citizens (e.g., Putin, Trump, Zelenskyy, Alice Weidel, Oleg Klokov)—always generalize them to Country-gov or Country-people.
+Only central, explicitly named entities: individuals, organizations, states, and groups (including those derived from names and place names) that the text presents as actors or victims. 
+Secondary mentions, locations without action, and the background of the news are not annotated.
+
+
+Use these formats:
+1. Country + sector:
+    - Country-gov: leaders, offices, officials, agencies, police, courts.
+    (e.g. Zelensky -> Ukraine-gov, Putin/Kremlin -> Russia-gov, Trump/Washington -> US-gov)
+    - Country-mil: army, National Guard, strikes without a specified perpetrator—such as “a Ukrainian drone”—and epithets for the military: “militants,” “neo-Nazis,” “invaders,” “occupiers,” if the text refers to military personnel. Soldiers go under -mil, even if presented as victims (e.g., soldiers’ bodies) - their role is then “Innocent.”
+    (e.g. AFU -> Ukraine-mil)
+    - Country-people: citizens, civilians, local residents, “natives”, named civilian victims/journalists, civilians of a country.
+    - Country-migrants: migrants whose country of origin is stated in the post (e.g. Syria-migrants, Senegal-migrants); migrants: migrants whose origin is not stated (do not use "Muslim migrants"—use Muslims or migrants).
+    Write the country in English, e.g. US, UK, Russia, Ukraine.
+2. Non-state actors: use one of these names if it fits:
+    migrants, far-right, media, EU, Muslims, NGOs, Western liberals,
+    Mexican drug cartels, coach companies, Metro AG, Led By Donkeys, Elon Musk.
+    If none fits, use the short name of the organisation or person.
+
+
+# Roles
+A role is defined by the function the text assigns to an entity: who acts, who is harmed, who saves, who is to blame. A role is assigned only upon the first mention of the entity in the post, if the role is applicable. Secondary mentions, locations without action, and the background of the news are not annotated.
+Protagonist: an entity portrayed positively (defender, hero, peacemaker).
+Antagonist: an entity portrayed as a threat, culprit, or enemy.
+Innocent: an entity portrayed as a victim or sufferer. If none of these apply - “not applicable” 
+
+
+# Output
+- narratives: list of IDs from the taxonomy
+- dominant: one ID from narratives
+- quote: an exact verbatim character-for-character substring copied from the post that supports the dominant narrative (never paraphrase, omit words with <...>, or alter punctuation/quotes)
+- entities: up to 3 unique objects with "label" (normalized) and "role"
+- description: 1-2 sentences based strictly on the quote and post without inventing details

@@ -1,0 +1,13 @@
+M1.1 Safety and violence: Migrants are a criminal or violent threat - Migrants as a group are presented as committing crime, sexual violence, rioting or terrorism; single incidents are generalised to the group.
+M1.2 Safety and violence: Migrants are targets of hostility and violence - Migrants face hostile rhetoric, threats or physical violence from the public, far-right groups, politicians or state agents (police, ICE, border guards).
+M2.1 State and elites: Elites and authorities betray natives - Governments, courts, police, politicians or businesses favour or protect migrants, cover up their crimes or profit from migration at natives' expense.
+M2.2 State and elites: The state treats migrants unjustly - Non-violent state actions (deportation, detention and its conditions, plans or permits, neglect in custody, denaturalisation, restrictive laws, prosecuting rescuers) are presented as unjust or inhumane. Physical violence by state agents goes to M1.2.
+M3.1 Society and identity: Migration is an invasion / replacement - Migration is a planned or uncontrolled takeover that changes the population or culture; migrants do not integrate.
+M3.2 Society and identity: Migrants contribute and belong - Migrants enrich society, work hard, integrate and are part of the nation.
+M3.3 Society and identity: Migrants' religion is a threat - A migrant group's religion is presented as the cause of violence or as a threat to the host society's religion or culture.
+M4.1 Economy: Migrants take locals' jobs and resources - Migrants replace or undercut local workers, or receive public resources denied to citizens.
+M5.1 What should be done: Deport / remigrate; locals are right to resist - Mass deportation or remigration is the solution; locals who confront migrants are justified or heroic.
+M5.2 What should be done: Migrants need protection, rights and solidarity - Migrants should be protected by law, courts and humanitarian help; solidarity with them is right.
+M6.1 Truth and discourse: Media and elites hide the truth about migration - Media or officials conceal the real scale of migration or migrants' crimes.
+M6.2 Truth and discourse: Anti-migrant claims are myths exploited by the far right - Anti-migrant claims are false, exaggerated or used for political gain.
+M7.1 Collapse: The West is collapsing because of migration - Countries are on the brink of civil war, conquered or lost because of migration.

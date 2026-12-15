@@ -1,0 +1,22 @@
+F1.1 Responsibility for the war: Blaming the war on others - Ukraine, the West or NATO is responsible for starting or prolonging the war, rather than Russia.
+F1.2 Responsibility for the war: Russia is the victim - Russia is the harmed or threatened party; its actions are self-defence or a response to hostility and Russophobia. Do not use for routine diplomatic disputes (visas, bilateral treaties) or sarcastic pro-Ukrainian posts mocking Russian claims.
+F1.3 Responsibility for the war: Russia is the aggressor - Russia started the war or is responsible for its continuation. Use F8.2 instead if the focus is specifically on threats/risks to third countries beyond Ukraine.
+F2.1 Discrediting the opponent: Discrediting Ukrainian nation and society - Ukrainians as a people or society are portrayed negatively (extremist, illegitimate, Nazi), including claims that Ukraine's history or statehood is artificial or part of Russia.
+F2.2 Discrediting the opponent: Discrediting Ukrainian military - Ukrainian forces are incompetent, corrupt, committing abuses (including shelling civilians or civilian infrastructure) or combat ineffective without support. Apply only to Ukraine-mil (never use F2.4 for Ukrainian forces).
+F2.3 Discrediting the opponent: Discrediting Ukrainian government, officials and policies - Ukrainian leadership is corrupt, illegitimate, incompetent, controlled from abroad or acts against its own citizens, including claims that officials are linked to organised crime. Apply only to Ukraine-gov (never use for Russia-gov or US-gov).
+F2.4 Discrediting the opponent: Russia acts criminally / inhumanely - Russian state or forces commit crimes against civilians or prisoners, or treat people, including their own soldiers, inhumanely. Apply only to Russia-gov or Russia-mil (never use for Ukraine-mil; do not use for neutral human-interest reporting without blame framing).
+F3.1 Praise of own side: Praise of Russia - Russia's military strength, leadership, international or domestic support, or role as guarantor of peace.
+F3.2 Praise of own side: Ukraine's defence is effective - Ukrainian forces or security services are successful, capable or adaptive.
+F4.1 Western support: The EU/West is divided and weak - Western states are disunited, indecisive or lack the capacity to act.
+F4.2 Western support: The West is overreacting - Western responses (sanctions, warnings, defence spending, visa bans, anti-Russian rhetoric) are excessive, irrational, or unjustified.
+F4.3 Western support: The West is abandoning Ukraine / siding with Russia - Western governments, especially the US, reduce, delay or condition support, act in Russia's favour, or care only about their own interests.
+F4.4 Western support: Supporting Ukraine protects Europe - Support for Ukraine is necessary for Europe's own security or values.
+F5.1 Peace and negotiations: Diplomacy does / will not work; West and Ukraine sabotage peace - Negotiations are futile, or Ukraine or the West is blamed for blocking a settlement. (Pro-Russian framing; do not use for warnings that a bad peace enables future Russian aggression—use F5.2).
+F5.2 Peace and negotiations: Russia does not want real peace; pressure must continue - Russia's peace offers are insincere, a bad peace/surrender only lets Russia prepare for another war, and pressure/sanctions must continue.
+F6.1 Media and disinformation: Media cannot be trusted - Western or Ukrainian media are propaganda or unreliable.
+F6.2 Media and disinformation: Russia spreads disinformation - Russian statements or media are lies, propaganda or influence operations (including sarcastic posts mocking Russian official narratives).
+F7.1 War outcomes: Russia is losing / will lose - Russian military failure, heavy losses or predicted defeat.
+F7.2 War outcomes: Ukraine is losing / will lose - Ukrainian defeat or collapse; Russia cannot be defeated.
+F8.1 Escalation and threats: The war risks escalating - The war may lead to WWIII, nuclear use or direct NATO involvement.
+F8.2 Escalation and threats: Russia threatens countries beyond Ukraine - Russian attacks, hybrid operations, election interference, or imperial ambitions endanger other states beyond Ukraine.
+No narrative - The text contains no narrative under the neutral-journalist test (e.g., purely factual diplomatic notes on bilateral agreements or neutral human-interest reporting on civilians coping with wartime conditions without blame framing).
