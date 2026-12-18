@@ -33,8 +33,8 @@ Your task is to:
 - quote: an exact substring of the post that supports the dominant narrative ("" if there is no narrative)"""
 
 STEP2_TASK = """# Task
-You are given one Telegram post and its dominant narrative.
 Select up to three central entities of the dominant narrative with their roles.
+Return fewer entities if fewer are central; do not fill the list up to three.
 If the dominant narrative is "none", still return up to 3 central entities with the role "not applicable".
 
 # Output

@@ -3,8 +3,8 @@ import csv
 import json
 
 GOLD_FILE = "PoC/dev_annotation.csv"   # text + gold codes
-RESULTS_FILE1 = "PoC/results_b1.jsonl"
-RESULTS_FILE2 = "PoC/results_p1.jsonl"
+RESULTS_FILE1 = "PoC/results/results_b1.jsonl"
+RESULTS_FILE2 = "PoC/results/results_p1.jsonl"
 
 
 def split(cell):
@@ -98,7 +98,7 @@ evaluate(GOLD_FILE, RESULTS_FILE2, name="P1")
 import json
 
 for name in ["b1", "p1"]:
-    rows = [json.loads(l) for l in open(f"PoC/results_{name}.jsonl", encoding="utf-8")]
+    rows = [json.loads(l) for l in open(f"PoC/results/results_{name}.jsonl", encoding="utf-8")]
     n = len(rows)
     calls = sum(r["log"].get("calls", 1) for r in rows) / n
     tin = sum(r["log"]["in_tokens"] for r in rows) / n
